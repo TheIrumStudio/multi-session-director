@@ -1,0 +1,15 @@
+{
+  "name": "multi-session-director",
+  "description": "One skill: run many coding-agent sessions on one codebase.",
+  "owner": {
+    "name": "The Irum Studio Co., Ltd.",
+    "url": "https://github.com/TheIrumStudio"
+  },
+  "plugins": [
+    {
+      "name": "multi-session-director",
+      "source": "./",
+      "description": "Run many coding-agent sessions on one codebase with clear roles, clean handoffs, shared-resource locks and lower token use."
+    }
+  ]
+}

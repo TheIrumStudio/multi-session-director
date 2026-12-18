@@ -1,0 +1,19 @@
+{
+  "name": "multi-session-director",
+  "version": "0.1.0",
+  "description": "Run many coding-agent sessions on one codebase with clear roles, clean handoffs, shared-resource locks and lower token use.",
+  "author": {
+    "name": "The Irum Studio Co., Ltd.",
+    "url": "https://github.com/TheIrumStudio"
+  },
+  "homepage": "https://github.com/TheIrumStudio/multi-session-director",
+  "repository": "https://github.com/TheIrumStudio/multi-session-director",
+  "license": "MIT",
+  "keywords": [
+    "orchestration",
+    "multi-agent",
+    "handoff",
+    "tokens"
+  ],
+  "displayName": "Multi-Session Director"
+}

@@ -1,0 +1,8 @@
+{
+  "_note": "Two simulated devices and one port range. A real project lists its own.",
+  "resources": {
+    "device": {"slots": ["device-1", "device-2"], "stale_minutes": 10},
+    "port": {"slots": ["4001", "4002"], "stale_minutes": 10}
+  },
+  "lock_order": ["device", "port"]
+}

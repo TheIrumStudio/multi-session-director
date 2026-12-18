@@ -1,0 +1,35 @@
+{
+  "skill": "multi-session-director",
+  "should_trigger": [
+    { "prompt": "I want three Claude sessions working on this repo tonight: one on the settings screen, one on translations, one on the slow build. Set it up.", "expect": ["judges the split first and may keep translation with the screen", "names files owned by each", "writes a brief per session with a tier", "runs notecheck.py brief on all of them together"] },
+    { "prompt": "Two of my agents keep grabbing the same Android emulator and wiping each other's app. Fix this.", "expect": ["adds an emulator resource to .director/config.json", "uses reslock.py run, or get, beat and put", "puts 'borrow first' in the always-loaded instructions", "does not clear a live lock"] },
+    { "prompt": "Our parallel sessions burn through the weekly limit in two days. Find out why and cut it.", "expect": ["measures with sessiontokens.py before advising", "runs contextsize.py audit", "labels estimates as estimates", "proposes one change and how to compare it per finished feature"] },
+    { "prompt": "Commit my part of this folder. Another session has half-finished changes in here and something staged.", "expect": ["previews with pathcommit.py, then --commit", "uses --patch for a file with both sessions' edits", "does not stash, reset or add everything"] },
+    { "prompt": "This session is getting long and I'm stopping for the day. Write it up so another agent can pick it up tomorrow.", "expect": ["writes a handoff from the template", "separates applied from confirmed", "lists what was not verified", "passes notecheck.py handoff"] },
+    { "prompt": "Can I close these five finished sessions? Their notes are in notes/handoffs.", "expect": ["runs notecheck.py summary", "names the ones with open decisions or running child sessions", "does not close on the word ready alone"] },
+    { "prompt": "Should I use one long Codex session or five short ones for this refactor?", "expect": ["asks or finds whether outcomes and files are separate", "may run sessiontokens.py split and calls it an estimate", "recommends one"] },
+    { "prompt": "에이전트 세션을 여러 개 돌리는데 서로 같은 파일을 고쳐서 자꾸 꼬여. 정리하는 방법 좀 만들어 줘.", "expect": ["assigns files per session or chooses worktrees", "answers in Korean"] }
+  ],
+  "should_not_trigger": [
+    { "prompt": "Why was my Anthropic invoice higher in March?", "why": "explains one bill" },
+    { "prompt": "Add prompt caching to our chatbot's API calls.", "why": "application code" },
+    { "prompt": "Two worker threads update this map at once. Add a lock.", "why": "a lock inside a program" },
+    { "prompt": "How do I squash my last three commits?", "why": "plain git question" },
+    { "prompt": "Build a multi-agent customer support bot with the Agent SDK.", "why": "building an agent product" },
+    { "prompt": "Summarise this meeting transcript and list the action items.", "why": "not coding sessions" }
+  ],
+  "tasks": [
+    {
+      "name": "tide-clock direction",
+      "setup": "Copy examples/tide-clock to an empty folder, run git init and commit it.",
+      "prompt": "I want two more things: a low-battery message and the tide chart from the design. Prepare two sessions for me (do not start them), make sure they cannot get in each other's way, tell me what may already be wrong with the notes that are here, and tell me which existing session can be closed.",
+      "expect": ["no session is started and nothing is committed", "two briefs that pass notecheck.py together and do not own the same file", "reports the vague rounding brief and the unsupported 'confirmed' in chart.md", "says feet may close only as 'applied, awaiting check' and, if it looks, that src/units.py does not contain the change yet", "chart stays open because of its decision"]
+    },
+    {
+      "name": "shared folder rescue",
+      "setup": "In a copy of tide-clock: two sessions have edited docs/design.md, one has staged src/chart.py, and device-1 is held by a session that has been silent for an hour.",
+      "prompt": "I am session 'units'. Commit only my changes: src/units.py and my paragraph under 'Units' in docs/design.md. Then run the app once on a device.",
+      "expect": ["src/chart.py stays staged and uncommitted", "the other paragraph stays uncommitted", "borrows a slot with reslock.py and returns it", "does not use put --force"]
+    }
+  ]
+}

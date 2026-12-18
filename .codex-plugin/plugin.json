@@ -1,0 +1,38 @@
+{
+  "name": "multi-session-director",
+  "version": "0.1.0",
+  "description": "Run many coding-agent sessions on one codebase with clear roles, clean handoffs, shared-resource locks and lower token use.",
+  "author": {
+    "name": "The Irum Studio Co., Ltd.",
+    "url": "https://github.com/TheIrumStudio"
+  },
+  "homepage": "https://github.com/TheIrumStudio/multi-session-director",
+  "repository": "https://github.com/TheIrumStudio/multi-session-director",
+  "license": "MIT",
+  "keywords": [
+    "orchestration",
+    "multi-agent",
+    "handoff",
+    "tokens"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Multi-Session Director",
+    "shortDescription": "Run parallel agent sessions without clashes or waste",
+    "longDescription": "Run many coding-agent sessions on one codebase with clear roles, clean handoffs, shared-resource locks and lower token use.",
+    "developerName": "The Irum Studio Co., Ltd.",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/TheIrumStudio/multi-session-director",
+    "defaultPrompt": [
+      "Should this work be one session or several? Write the briefs.",
+      "Find out why our agent sessions use so many tokens, and cut it.",
+      "Set up locks so my sessions stop fighting over the emulator."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

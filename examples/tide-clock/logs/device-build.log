@@ -1,0 +1,375 @@
+tide-clock device build 0.3.1
+[  1/360] CC build/battery_1.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[  2/360] CC build/clock_2.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[  3/360] CC build/button_3.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[  4/360] CC build/harbour_4.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[  5/360] CC build/table_5.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[  6/360] CC build/sleep_6.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[  7/360] CC build/table_7.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[  8/360] CC build/battery_8.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[  9/360] CC build/units_9.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 10/360] CC build/harbour_10.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[ 11/360] CC build/sleep_11.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 12/360] CC build/font_12.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[ 13/360] CC build/harbour_13.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[ 14/360] CC build/table_14.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 15/360] CC build/button_15.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[ 16/360] CC build/button_16.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[ 17/360] CC build/table_17.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 18/360] CC build/font_18.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[ 19/360] CC build/table_19.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 20/360] CC build/sleep_20.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 21/360] CC build/button_21.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[ 22/360] CC build/harbour_22.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[ 23/360] CC build/units_23.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 24/360] CC build/table_24.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 25/360] CC build/font_25.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[ 26/360] CC build/units_26.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 27/360] CC build/harbour_27.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[ 28/360] CC build/units_28.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 29/360] CC build/units_29.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 30/360] CC build/button_30.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[ 31/360] CC build/harbour_31.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[ 32/360] CC build/font_32.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[ 33/360] CC build/harbour_33.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[ 34/360] CC build/sleep_34.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 35/360] CC build/clock_35.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[ 36/360] CC build/panel_36.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[ 37/360] CC build/button_37.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[ 38/360] CC build/clock_38.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[ 39/360] CC build/sleep_39.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 40/360] CC build/table_40.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 41/360] CC build/units_41.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 42/360] CC build/panel_42.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[ 43/360] CC build/sleep_43.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 44/360] CC build/clock_44.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[ 45/360] CC build/table_45.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+vendor/display/table.h:45: note: unused parameter 'reserved'
+[ 46/360] CC build/units_46.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 47/360] CC build/units_47.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 48/360] CC build/font_48.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[ 49/360] CC build/battery_49.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[ 50/360] CC build/table_50.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 51/360] CC build/sleep_51.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 52/360] CC build/table_52.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 53/360] CC build/units_53.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 54/360] CC build/harbour_54.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[ 55/360] CC build/units_55.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 56/360] CC build/font_56.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[ 57/360] CC build/buzzer_57.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[ 58/360] CC build/sleep_58.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 59/360] CC build/button_59.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[ 60/360] CC build/battery_60.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[ 61/360] CC build/buzzer_61.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[ 62/360] CC build/units_62.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 63/360] CC build/buzzer_63.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[ 64/360] CC build/battery_64.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[ 65/360] CC build/panel_65.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[ 66/360] CC build/font_66.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[ 67/360] CC build/clock_67.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[ 68/360] CC build/font_68.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[ 69/360] CC build/table_69.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 70/360] CC build/units_70.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 71/360] CC build/panel_71.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[ 72/360] CC build/sleep_72.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 73/360] CC build/buzzer_73.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[ 74/360] CC build/battery_74.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[ 75/360] CC build/buzzer_75.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[ 76/360] CC build/panel_76.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[ 77/360] CC build/units_77.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 78/360] CC build/table_78.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 79/360] CC build/table_79.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 80/360] CC build/sleep_80.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 81/360] CC build/button_81.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[ 82/360] CC build/clock_82.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[ 83/360] CC build/battery_83.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[ 84/360] CC build/clock_84.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[ 85/360] CC build/buzzer_85.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[ 86/360] CC build/button_86.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[ 87/360] CC build/harbour_87.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[ 88/360] CC build/table_88.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 89/360] CC build/sleep_89.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[ 90/360] CC build/units_90.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+vendor/display/units.h:90: note: unused parameter 'reserved'
+[ 91/360] CC build/battery_91.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[ 92/360] CC build/battery_92.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[ 93/360] CC build/battery_93.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[ 94/360] CC build/units_94.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 95/360] CC build/buzzer_95.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[ 96/360] CC build/units_96.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[ 97/360] CC build/buzzer_97.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[ 98/360] CC build/table_98.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[ 99/360] CC build/table_99.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[100/360] CC build/panel_100.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[101/360] CC build/buzzer_101.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[102/360] CC build/table_102.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[103/360] CC build/harbour_103.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[104/360] CC build/panel_104.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[105/360] CC build/units_105.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[106/360] CC build/buzzer_106.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[107/360] CC build/panel_107.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[108/360] CC build/button_108.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[109/360] CC build/battery_109.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[110/360] CC build/harbour_110.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[111/360] CC build/buzzer_111.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[112/360] CC build/battery_112.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[113/360] CC build/clock_113.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[114/360] CC build/units_114.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[115/360] CC build/table_115.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[116/360] CC build/buzzer_116.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[117/360] CC build/harbour_117.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[118/360] CC build/font_118.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[119/360] CC build/panel_119.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[120/360] CC build/clock_120.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[121/360] CC build/font_121.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[122/360] CC build/button_122.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[123/360] CC build/button_123.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[124/360] CC build/buzzer_124.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[125/360] CC build/table_125.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[126/360] CC build/clock_126.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[127/360] CC build/buzzer_127.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[128/360] CC build/button_128.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[129/360] CC build/sleep_129.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[130/360] CC build/panel_130.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[131/360] CC build/clock_131.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[132/360] CC build/button_132.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[133/360] CC build/sleep_133.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[134/360] CC build/panel_134.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[135/360] CC build/button_135.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+vendor/display/button.h:135: note: unused parameter 'reserved'
+[136/360] CC build/battery_136.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[137/360] CC build/button_137.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[138/360] CC build/font_138.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[139/360] CC build/clock_139.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[140/360] CC build/table_140.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[141/360] CC build/clock_141.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[142/360] CC build/clock_142.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[143/360] CC build/font_143.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[144/360] CC build/font_144.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[145/360] CC build/harbour_145.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[146/360] CC build/buzzer_146.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[147/360] CC build/units_147.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[148/360] CC build/clock_148.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[149/360] CC build/panel_149.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[150/360] CC build/panel_150.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[151/360] CC build/harbour_151.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[152/360] CC build/clock_152.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[153/360] CC build/button_153.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[154/360] CC build/sleep_154.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[155/360] CC build/battery_155.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[156/360] CC build/units_156.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[157/360] CC build/units_157.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[158/360] CC build/battery_158.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[159/360] CC build/clock_159.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[160/360] CC build/sleep_160.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[161/360] CC build/units_161.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[162/360] CC build/harbour_162.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[163/360] CC build/buzzer_163.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[164/360] CC build/sleep_164.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[165/360] CC build/button_165.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[166/360] CC build/button_166.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[167/360] CC build/button_167.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[168/360] CC build/button_168.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[169/360] CC build/table_169.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[170/360] CC build/buzzer_170.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[171/360] CC build/button_171.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[172/360] CC build/harbour_172.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[173/360] CC build/font_173.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[174/360] CC build/table_174.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[175/360] CC build/font_175.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[176/360] CC build/buzzer_176.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[177/360] CC build/clock_177.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[178/360] CC build/table_178.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[179/360] CC build/battery_179.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[180/360] CC build/units_180.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+vendor/display/units.h:180: note: unused parameter 'reserved'
+[181/360] CC build/harbour_181.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[182/360] CC build/table_182.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[183/360] CC build/harbour_183.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[184/360] CC build/units_184.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[185/360] CC build/clock_185.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[186/360] CC build/sleep_186.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[187/360] CC build/table_187.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[188/360] CC build/battery_188.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[189/360] CC build/units_189.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[190/360] CC build/harbour_190.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[191/360] CC build/table_191.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[192/360] CC build/font_192.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[193/360] CC build/units_193.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[194/360] CC build/button_194.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[195/360] CC build/clock_195.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[196/360] CC build/panel_196.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[197/360] CC build/battery_197.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[198/360] CC build/units_198.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[199/360] CC build/battery_199.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[200/360] CC build/buzzer_200.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[201/360] CC build/table_201.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[202/360] CC build/table_202.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[203/360] CC build/buzzer_203.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[204/360] CC build/buzzer_204.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[205/360] CC build/buzzer_205.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[206/360] CC build/buzzer_206.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[207/360] CC build/panel_207.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[208/360] CC build/table_208.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[209/360] CC build/clock_209.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[210/360] CC build/table_210.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[211/360] CC build/battery_211.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[212/360] CC build/panel_212.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+src/panel.c:88:17: error: 'CHART_WIDTH' undeclared (first use in this function)
+   int cols = CHART_WIDTH * scale;
+[213/360] CC build/buzzer_213.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+src/panel.c:89:17: error: 'CHART_WIDTH' undeclared (first use in this function)
+   int cols = CHART_WIDTH * scale;
+[214/360] CC build/clock_214.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[215/360] CC build/sleep_215.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[216/360] CC build/harbour_216.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[217/360] CC build/font_217.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[218/360] CC build/sleep_218.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[219/360] CC build/battery_219.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[220/360] CC build/clock_220.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[221/360] CC build/sleep_221.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[222/360] CC build/harbour_222.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[223/360] CC build/sleep_223.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[224/360] CC build/panel_224.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[225/360] CC build/table_225.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+vendor/display/table.h:225: note: unused parameter 'reserved'
+[226/360] CC build/panel_226.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[227/360] CC build/sleep_227.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[228/360] CC build/battery_228.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[229/360] CC build/clock_229.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[230/360] CC build/battery_230.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[231/360] CC build/font_231.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[232/360] CC build/sleep_232.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[233/360] CC build/sleep_233.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[234/360] CC build/sleep_234.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[235/360] CC build/battery_235.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[236/360] CC build/font_236.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[237/360] CC build/units_237.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[238/360] CC build/font_238.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[239/360] CC build/font_239.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[240/360] CC build/button_240.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[241/360] CC build/font_241.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[242/360] CC build/font_242.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[243/360] CC build/sleep_243.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[244/360] CC build/buzzer_244.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[245/360] CC build/battery_245.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[246/360] CC build/harbour_246.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[247/360] CC build/harbour_247.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[248/360] CC build/panel_248.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[249/360] CC build/buzzer_249.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[250/360] CC build/panel_250.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[251/360] CC build/font_251.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[252/360] CC build/units_252.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[253/360] CC build/battery_253.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[254/360] CC build/buzzer_254.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[255/360] CC build/battery_255.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[256/360] CC build/battery_256.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[257/360] CC build/table_257.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[258/360] CC build/font_258.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[259/360] CC build/table_259.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[260/360] CC build/font_260.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[261/360] CC build/buzzer_261.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[262/360] CC build/font_262.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[263/360] CC build/battery_263.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[264/360] CC build/font_264.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[265/360] CC build/buzzer_265.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[266/360] CC build/units_266.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[267/360] CC build/units_267.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[268/360] CC build/harbour_268.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[269/360] CC build/buzzer_269.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[270/360] CC build/battery_270.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+vendor/display/battery.h:270: note: unused parameter 'reserved'
+[271/360] CC build/table_271.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[272/360] CC build/table_272.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[273/360] CC build/button_273.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[274/360] CC build/font_274.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[275/360] CC build/buzzer_275.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[276/360] CC build/clock_276.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[277/360] CC build/button_277.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[278/360] CC build/battery_278.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[279/360] CC build/table_279.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[280/360] CC build/button_280.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[281/360] CC build/buzzer_281.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[282/360] CC build/button_282.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[283/360] CC build/table_283.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[284/360] CC build/clock_284.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[285/360] CC build/clock_285.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[286/360] CC build/clock_286.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[287/360] CC build/harbour_287.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[288/360] CC build/clock_288.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[289/360] CC build/units_289.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[290/360] CC build/buzzer_290.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[291/360] CC build/clock_291.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[292/360] CC build/units_292.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[293/360] CC build/units_293.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[294/360] CC build/buzzer_294.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[295/360] CC build/battery_295.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[296/360] CC build/clock_296.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[297/360] CC build/sleep_297.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[298/360] CC build/sleep_298.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[299/360] CC build/clock_299.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[300/360] CC build/harbour_300.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[301/360] CC build/harbour_301.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[302/360] CC build/table_302.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[303/360] CC build/sleep_303.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[304/360] CC build/clock_304.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[305/360] CC build/button_305.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[306/360] CC build/font_306.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[307/360] CC build/font_307.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[308/360] CC build/harbour_308.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[309/360] CC build/panel_309.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[310/360] CC build/font_310.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[311/360] CC build/panel_311.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[312/360] CC build/sleep_312.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[313/360] CC build/font_313.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[314/360] CC build/units_314.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[315/360] CC build/battery_315.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+vendor/display/battery.h:315: note: unused parameter 'reserved'
+[316/360] CC build/panel_316.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[317/360] CC build/sleep_317.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[318/360] CC build/button_318.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[319/360] CC build/clock_319.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[320/360] CC build/harbour_320.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[321/360] CC build/battery_321.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[322/360] CC build/buzzer_322.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[323/360] CC build/units_323.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[324/360] CC build/sleep_324.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[325/360] CC build/button_325.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/button.c
+[326/360] CC build/sleep_326.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[327/360] CC build/clock_327.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[328/360] CC build/sleep_328.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[329/360] CC build/clock_329.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[330/360] CC build/sleep_330.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[331/360] CC build/sleep_331.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[332/360] CC build/harbour_332.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[333/360] CC build/buzzer_333.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[334/360] CC build/clock_334.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[335/360] CC build/units_335.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[336/360] CC build/harbour_336.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[337/360] CC build/clock_337.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[338/360] CC build/clock_338.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[339/360] CC build/clock_339.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/clock.c
+[340/360] CC build/buzzer_340.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[341/360] CC build/units_341.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/units.c
+[342/360] CC build/table_342.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[343/360] CC build/sleep_343.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[344/360] CC build/harbour_344.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[345/360] CC build/battery_345.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/battery.c
+[346/360] CC build/sleep_346.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[347/360] CC build/sleep_347.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[348/360] CC build/sleep_348.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[349/360] CC build/buzzer_349.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[350/360] CC build/table_350.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[351/360] CC build/sleep_351.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[352/360] CC build/harbour_352.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[353/360] CC build/font_353.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[354/360] CC build/font_354.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/font.c
+[355/360] CC build/panel_355.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/panel.c
+[356/360] CC build/harbour_356.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/harbour.c
+[357/360] CC build/table_357.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/table.c
+[358/360] CC build/sleep_358.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+[359/360] CC build/buzzer_359.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/buzzer.c
+[360/360] CC build/sleep_360.o  -Os -Wall -mcpu=small -Iinclude -Ivendor/display/include -DPANEL=2 src/sleep.c
+vendor/display/sleep.h:360: note: unused parameter 'reserved'
+2 errors generated.
+ninja: build stopped: subcommand failed.

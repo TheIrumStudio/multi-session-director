@@ -1,0 +1,14 @@
+{
+  "_note": "Copy to .director/config.json and delete what you do not need. Every key is optional. Keys starting with _ are comments.",
+  "tiers": {
+    "decide": {"use_for": "open decisions, new structure, risky review, directing", "model": null},
+    "build": {"use_for": "making something already decided, fixing, testing", "model": null},
+    "carry": {"use_for": "moving, listing, committing a given file list, finding error lines", "model": null}
+  },
+  "max_active_sessions": 4,
+  "resources": {
+    "editor": {"slots": ["editor-1", "editor-2"], "stale_minutes": 60, "min_free_disk_gb": 20},
+    "port": {"slots": ["4001", "4002", "4003"], "stale_minutes": 30, "scope": "machine"}
+  },
+  "lock_order": ["editor", "port"]
+}
