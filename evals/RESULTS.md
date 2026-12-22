@@ -13,6 +13,9 @@ Date: 2026-12-17. macOS 27 (Apple silicon), Python 3.15, git 2.56, Claude Code 2
 - made-up Claude Code and Codex logs with repeated, copied and half-written lines, and a check
   that no prompt text or folder name is printed.
 
+On 2026-12-22 the repository's workflow ran the same tests and the walkthrough on Ubuntu with
+Python 3.10 and 3.13. All passed.
+
 To see whether the two lock races are really tested, the `flock` call was removed in a copy. Both
 tests then failed.
 
@@ -41,9 +44,9 @@ The changes were tested by the automatic tests. The two tasks were **not** run a
 
 ## Not tested
 
-- **Linux.** The scripts are written for it (`/proc`, `flock`) and the repository's workflow runs the
-  tests on Ubuntu, but no Linux machine was available for this check.
-- Python 3.10 to 3.14, network folders, and Windows with or without WSL.
+- **Linux by hand.** The workflow runs the tests and the walkthrough on Ubuntu (see above), but
+  nobody has used the scripts on a Linux machine.
+- Python 3.11, 3.12 and 3.14, network folders, and Windows with or without WSL.
 - Whether the skill starts by itself for the prompts in `evals.json`; the fresh agents were told to read it.
 - A fresh agent in Codex. Installing and the sandbox were checked, a full task was not.
 - Real savings. No before-and-after comparison of real projects has been made, so none is claimed.
