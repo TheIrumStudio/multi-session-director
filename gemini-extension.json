@@ -1,0 +1,5 @@
+{
+  "name": "multi-session-director",
+  "version": "0.1.1",
+  "description": "Run many coding-agent sessions on one codebase with clear roles, clean handoffs, shared-resource locks and lower token use."
+}

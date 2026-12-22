@@ -48,6 +48,7 @@ The changes were tested by the automatic tests. The two tasks were **not** run a
   nobody has used the scripts on a Linux machine.
 - Python 3.11, 3.12 and 3.14, network folders, and Windows with or without WSL.
 - Whether the skill starts by itself for the prompts in `evals.json`; the fresh agents were told to read it.
+- Gemini CLI. The extension file follows its documented format, but it was not installed or run there.
 - A fresh agent in Codex. Installing and the sandbox were checked, a full task was not.
 - Real savings. No before-and-after comparison of real projects has been made, so none is claimed.
 - Several real sessions working at once with this plugin. The tests use processes, not agents.

@@ -30,6 +30,14 @@ codex plugin marketplace add TheIrumStudio/multi-session-director
 codex plugin add multi-session-director@multi-session-director
 ```
 
+Gemini CLI:
+
+```
+gemini extensions install https://github.com/TheIrumStudio/multi-session-director
+```
+
+The token reports read Claude Code and Codex logs only. The other tools do not depend on the host.
+
 For another tool that reads the Agent Skills format, copy `skills/multi-session-director` into its skills folder.
 
 Then ask, for example:

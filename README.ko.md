@@ -30,6 +30,14 @@ codex plugin marketplace add TheIrumStudio/multi-session-director
 codex plugin add multi-session-director@multi-session-director
 ```
 
+Gemini CLI:
+
+```
+gemini extensions install https://github.com/TheIrumStudio/multi-session-director
+```
+
+토큰 보고서는 Claude Code와 Codex 기록만 읽습니다. 나머지 도구는 어디서 쓰든 같습니다.
+
 Agent Skills 형식을 읽는 다른 도구에서는 `skills/multi-session-director` 폴더를 그 도구의 스킬 폴더에 복사합니다.
 
 이렇게 말해 보세요.
