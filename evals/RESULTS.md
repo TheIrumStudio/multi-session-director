@@ -4,7 +4,7 @@ Date: 2026-12-17. macOS 27 (Apple silicon), Python 3.15, git 2.56, Claude Code 2
 
 ## Automatic tests
 
-`python3 -m unittest discover -s plugins/multi-session-director/tests`: 58 tests pass. They include:
+`python3 -m unittest discover -s tests`: 58 tests pass. They include:
 
 - eight processes borrowing and returning two slots in a loop, with never two holders of one slot;
 - twelve processes seeing the same expired slot at once, five rounds, always exactly one winner;

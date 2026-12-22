@@ -2,6 +2,8 @@
 
 A skill for Claude Code and Codex that helps you run several coding-agent sessions on one codebase without clashes, lost work or wasted tokens.
 
+<img src="docs/demo.gif" alt="The walkthrough: a vague brief is stopped, a forgotten device lock is taken over, a build log is cut down, and only one session's file is committed" width="100%">
+
 It gives your agent:
 
 - a **first question**: should this be split at all? One session, a helper agent or a separate session, with the costs of splitting counted;
@@ -67,6 +69,8 @@ Copy `skills/multi-session-director/assets/config.json` to `.director/config.jso
 
 We do not give a percentage, because it depends on your project. What we can say:
 
+- **One real project, one month:** one developer, one game, Claude Code, 2026-11-22 to 2026-12-22, read with `sessiontokens.py report`. 1,855 sessions and 517 helper agents made 126,126 requests. 98.1% of all input was re-read from the cache. A session's first request was 93,849 tokens at the median, and the project's `CLAUDE.md` was about 2,300 of those (an estimate). Helper agents used 4.9% of all tokens. This describes one machine. It is not a saving.
+- **A real log:** `quietrun.py --read` printed 7,486 of 36,384,497 characters of that project's Unity editor log.
 - **Measured on the sample files:** `quietrun.py` printed 745 of 41,018 characters of the sample build log and kept both errors. This shows how the tool works, not what you will save.
 - **Arithmetic:** with the made-up inputs in [splitting.md](skills/multi-session-director/references/splitting.md), splitting a short job cost 44% more input and splitting a long one 36% less. Splitting is not always cheaper.
 - **Yours:** `sessiontokens.py compare` measures tokens per finished feature before and after a change of habits.
@@ -89,7 +93,7 @@ Claude Code's own [agent teams](https://code.claude.com/docs/en/agent-teams) (ex
 ## Tests
 
 ```
-python3 -m unittest discover -s plugins/multi-session-director/tests
+python3 -m unittest discover -s tests
 ```
 
 MIT licence. 한국어: [README.ko.md](README.ko.md)

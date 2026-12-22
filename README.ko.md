@@ -2,6 +2,8 @@
 
 한 코드베이스에서 여러 코딩 에이전트 세션을 돌릴 때, 서로 부딪히거나 일을 잃거나 토큰을 낭비하지 않게 돕는 스킬입니다. Claude Code와 Codex에서 씁니다.
 
+<img src="docs/demo.gif" alt="예제 실행: 흐릿한 작업 지시를 막고, 잊힌 기기 잠금을 넘겨받고, 빌드 로그를 줄이고, 한 세션의 파일만 커밋한다" width="100%">
+
 에이전트에게 주는 것:
 
 - **첫 질문**: 나눌 일인가? 한 세션, 보조 에이전트, 별도 세션 중 무엇이 나은지 나누는 비용까지 세어 정합니다.
@@ -67,6 +69,8 @@ python3 examples/tide-clock/walkthrough.py
 
 프로젝트마다 달라서 비율을 내세우지 않습니다. 말할 수 있는 것은 이만큼입니다.
 
+- **실제 프로젝트 하나, 한 달**: 개발자 한 명, 게임 하나, Claude Code, 2026-11-22부터 2026-12-22까지를 `sessiontokens.py report`로 읽었습니다. 세션 1,855개와 보조 에이전트 517개가 요청 126,126건을 보냈습니다. 전체 입력의 98.1%가 캐시에서 다시 읽은 것이었습니다. 세션의 첫 요청은 중앙값 93,849토큰이었고, 그중 프로젝트의 `CLAUDE.md`는 약 2,300토큰(어림값)이었습니다. 보조 에이전트가 쓴 것은 전체의 4.9%였습니다. 컴퓨터 한 대의 기록이며 절감 수치가 아닙니다.
+- **실제 로그**: `quietrun.py --read`는 그 프로젝트의 Unity 에디터 로그 36,384,497자 가운데 7,486자만 출력했습니다.
 - **예제 파일로 잰 것**: `quietrun.py`는 예제 빌드 로그 41,018자 가운데 745자만 출력했고 오류 두 건은 모두 남았습니다. 도구가 하는 일을 보여 줄 뿐, 절감 약속이 아닙니다.
 - **계산**: [splitting.md](skills/multi-session-director/references/splitting.md)의 지어낸 값으로는, 짧은 일을 나누면 입력이 44% 늘고 긴 일을 나누면 36% 줄었습니다. 나눈다고 늘 싸지 않습니다.
 - **내 프로젝트**: `sessiontokens.py compare`로 습관을 바꾸기 전과 후를 완성한 기능 하나당 사용량으로 비교합니다.
@@ -89,7 +93,7 @@ Claude Code의 [에이전트 팀](https://code.claude.com/docs/en/agent-teams)(�
 ## 시험
 
 ```
-python3 -m unittest discover -s plugins/multi-session-director/tests
+python3 -m unittest discover -s tests
 ```
 
 MIT 라이선스. English: [README.md](README.md)
